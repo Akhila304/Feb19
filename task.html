@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>task</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<div class="container mt-3">
+<h1 class="text-bg-secondary text-center">LAPTOP STORE WEBSITE</h1>
+<div id="demo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <!-----------------Auto slide -------------->
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+</div>
+<!------------ The carousel ------------------->
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="lap1.png" alt="Los Angeles" class="d-block" style="max-width:100% ">
+<div class="carousel-caption"> 
+    <!------------------ Caption to the image ---------------->
+<h1 class="text-success">HP Victus</h1>
+<p class="text-primary">HP VICTUS 39.6CM(15.6) gAMING lAPTOP 15-FB3120ax, Blue</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="lap2.png" alt="Chicago" class="d-block" style="width:100%">
+<div class="carousel-caption">
+<h1 class="text-success">Samsun Galaxy Book 4</h1>
+<p class="text-primary">Full HD Screen | Intel Core i5 1335U Processor</p>
+</div>
+</div>
+<div class="carousel-item">
+<img src="lap3.jpg" alt="New York" class="d-block" style="max-width:100% ">
+<div class="carousel-caption">
+<h1 class="text-success">Dell 14 Plus and 16 Plus</h1>
+<p class="text-primary">Portable and powerful performance with built-in AI</p>
+</div>
+</div>
+</div>
+<!--------- Left and right CONROLS------------>
+<button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+<br><br>
+<!-------- Product Cards-------->
+<section>
+<h2>Latest Laptops</h2>
+<br>
+<div class="row">
+<!---------------- cards ------------->
+<div class="col-md-3">
+<div class="card">
+<img src="l1.jpg" class="card-img-top">
+<div class="card-title"><h4>Gaming Laptop</h4></div>
+<div class="card-text">Unleash the ultimate gaming experience with our top-notch gaming laptops, designed to deliver seamless performance and stunning visuals.</div>
+<div class="card-text"> Price: $1,00,999 </div>
+<div class="card-footer"><button type="button" class="text-bg-dark w-100">Add to cart</button></div>
+</div>
+</div>
+
+
+<div class="col-md-3">
+<div class="card">
+<img src="l2.jpeg" class="card-img-top">
+<div class="card-title"><h4>Buisness Laptops</h4></div>
+<div class="card-text">Boost productivity and efficiency with our sleek business laptops,with mouse and keyboard  designed for professionals on-the-go.</div>
+<div class="card-text"> Price: $75,099</div>
+<div class="card-footer"><button type="button" class="text-bg-dark w-100">Add to cart</button></div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<img src="l3.jpeg" class="card-img-top">
+<div class="card-title"><h4>Student Laptops</h4></div>
+<div class="card-text">Power your studies with our laptop</div>
+<div class="card-text"> Price: $89,000</div>
+<div class="card-footer"><button type="button" class="text-bg-dark w-100">Add to cart</button></div>
+</div>
+</div>
+</div>
+</section>
+<br>
+<!-------------- List Group :Categories-------------------->
+<section >
+<h2>Categories</h2>
+<br>
+<ul class="list-group ">
+<li class="list-group-item list-group-item-action">Gaming Laptops</li>
+<li class="list-group-item list-group-item-action">Buisness Laptops</li>
+<li class="list-group-item list-group-item-action">Student Laptops</li>
+<li class="list-group-item list-group-item-action">Accessories</li>
+<li class="list-group-item list-group-item-action text-bg-dark">Special offers</li>
+</ul>
+<br><br>
+</section>
+<!----------------- Progress Bar: Order Status ------------------>
+<section>
+<h2>Order Status</h2>
+<br>
+<div class="progress">
+<div class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+style="width:80%">70%</div>
+</div>
+<h4 class="text-center">Order Shipped</h4>
+</section>
+<br>
+<!-------- Pagination -------->
+<section>
+<ul class="pagination justify-content-center">
+<li class="page-item "><a class="page-link text-dark" href="#">Previous</a></li>
+<li class="page-item text-bg-dark "><a class="page-link text-dark" href="#">1</a></li>
+<li class="page-item  active"><a class="page-link text-dark" href="#">2</a></li>
+<li class="page-item text-bg-dark "><a class="page-link text-dark" href="#">3</a></li>
+<li class="page-item"><a class="page-link text-dark" href="#">Next</a></li>
+</ul>
+</section>
+<!--------- Loading Section ------->
+<section>
+<div class="container text-center mt-5">
+<div class="d-flex justify-content-center gap-4">
+<h4 >Loading Products....</h4>
+<div class="spinner-border spinner-border-lg"></div>
+<div class="spinner-grow spinner-grow-lg"></div>
+</div>
+</div><br><br>
+</section>
+</div>
+</body>
+</html>
